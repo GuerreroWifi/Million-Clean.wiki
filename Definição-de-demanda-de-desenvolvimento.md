@@ -1,1 +1,1 @@
-![Canvas](https://imgur.com/nGX4Ugd)
+![Canvas](https://i.imgur.com/nGX4Ugd.png)
