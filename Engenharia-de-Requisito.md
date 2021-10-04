@@ -8,18 +8,19 @@ Atualize a Wiki do projeto com os artefatos gerado a partir da engenharia de req
 
 
 A lista de requisitos deve ter as seguintes colunas:
-• Número do requisito
 
-• Descrição
+* Número do requisito
 
-• Classificação (RF: Requisito Funcional; RNF: Requisito Não Funcional)
+* Descrição
 
-• Dependências (Números de outros requisitos, os quais o requisito é dependente)
+* Classificação (RF: Requisito Funcional; RNF: Requisito Não Funcional)
 
-• Esforço (Para desenvolver: Alto; Médio; Baixo)
+* Dependências (Números de outros requisitos, os quais o requisito é dependente)
 
-• Relevância (Para o negócio: Alta; Média; Baixa)
+* Esforço (Para desenvolver: Alto; Médio; Baixo)
 
-• Risco (Para o projeto: Alto; Médio; Baixo)
+* Relevância (Para o negócio: Alta; Média; Baixa)
+
+* Risco (Para o projeto: Alto; Médio; Baixo)
 
 Ordene a tabela pela prioridade do requisito.
