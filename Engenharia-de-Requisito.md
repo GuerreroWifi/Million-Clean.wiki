@@ -1,5 +1,4 @@
 Lista de Requisitos sucintas
-
 | Murilo Magalhaes  | Lucas Guerrero |
 | ------------- | ------------- |
 | Fazer cadastro  | Realizar Cadastro  |
@@ -9,7 +8,6 @@ Lista de Requisitos sucintas
 | Data/Escolha/Pagamento do Serviço  |
 
 Requisitos iniciais
-
 | Murilo Magalhaes  |
 | ------------- |
 | Realizar cadastro  |
