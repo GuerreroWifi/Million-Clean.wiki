@@ -5,8 +5,9 @@ Atualize a Wiki do projeto com os artefatos gerado a partir da engenharia de req
 3. O grupo elabora o diagrama de casos de uso a partir dos requisitos iniciais (Gerar especificações mínimas).
 4. O grupo refina a lista de requisitos utilizando o diagrama de casos de uso e especificação mínima elaborados.
 5. O grupo prioriza a lista de requisitos.
-A lista de requisitos deve ter as seguintes colunas:
 
+
+A lista de requisitos deve ter as seguintes colunas:
 • Número do requisito
 
 • Descrição
