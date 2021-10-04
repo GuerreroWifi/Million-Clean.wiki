@@ -8,7 +8,6 @@ Atualize a Wiki do projeto com os artefatos gerado a partir da engenharia de req
 A lista de requisitos deve ter as seguintes colunas:
 
 • Número do requisito
-
 • Descrição
 
 • Classificação (RF: Requisito Funcional; RNF: Requisito Não Funcional)
