@@ -21,5 +21,7 @@ Requisitos iniciais
 Diagrama de casos de uso
 FOTO
 
+
 Requisitos consolidades e priorizados
 FOTO
+![](https://i.imgur.com/sJR3puv.png)
