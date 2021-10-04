@@ -19,7 +19,7 @@ Requisitos iniciais
 | Confirmação para realizar o trabalho   |
 
 Diagrama de casos de uso
-
+![](https://i.imgur.com/2aG4vYh.jpg)
 
 Requisitos consolidades e priorizados
 ![](https://i.imgur.com/cXabPqy.png)
