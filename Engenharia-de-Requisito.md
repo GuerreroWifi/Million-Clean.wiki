@@ -1,4 +1,6 @@
-| First Header  | Second Header |
+Lista de Requisitos sucintas
+
+| Murilo Magalhaes  | Lucas Guerrero |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Fazer cadastro  | Realizar Cadastro  |
+| Mostrar informações da conta  | Escolha de Trabalho a ser Pedido  |
