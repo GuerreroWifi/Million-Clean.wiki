@@ -23,4 +23,4 @@ Diagrama de casos de uso
 
 Requisitos consolidades e priorizados
 ![](https://i.imgur.com/cXabPqy.png)
-Link para a tabela: 
+Link para a tabela: https://docs.google.com/spreadsheets/d/1IRJA3VFpaCvvUkfyaYxyrX8jZqSvh0B5oEXMWItCv-s/edit#gid=0
