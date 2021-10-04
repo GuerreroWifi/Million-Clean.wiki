@@ -17,3 +17,9 @@ Requisitos iniciais
 | Escolha de funcionário para realizar o trabalho  |
 | Data/Escolha/Pagamento do Serviço  |
 | Confirmação para realizar o trabalho   |
+
+Diagrama de casos de uso
+FOTO
+
+Requisitos consolidades e priorizados
+FOTO
