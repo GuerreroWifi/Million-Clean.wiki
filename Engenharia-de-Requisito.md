@@ -22,4 +22,4 @@ Diagrama de casos de uso
 
 
 Requisitos consolidades e priorizados
-![](https://i.imgur.com/sJR3puv.png)
+![](https://i.imgur.com/cXabPqy.png)
