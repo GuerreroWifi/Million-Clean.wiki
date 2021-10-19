@@ -1,0 +1,1 @@
+[Especificação de caso de uso do projeto](https://github.com/GuerreroWifi/Million-Clean/blob/main/especificacao_caso_de_uso%20(1).xlsx)
